@@ -1,0 +1,19 @@
+{
+	"type": "MOD",
+	"title": "Overrides",
+	"name": "overrides",
+	"short_description": "Customize mods for your server.",
+	"dev_state": "ACTIVELY_DEVELOPED",
+	"ai_disclosure": "NONE",
+	"tags": ["crafting", "developer_tools", "server_tools", "world_tools"],
+	"content_warnings": null,
+	"license": "MIT",
+	"media_license": "MIT",
+	"repo": "https://codeberg.org/AntumLuanti/mod-overrides",
+	"issue_tracker": "https://codeberg.org/AntumLuanti/mod-overrides/issues",
+	"website": null,
+	"forums": null,
+	"video_url": null,
+	"donate_url": null,
+	"translation_url": null
+}
